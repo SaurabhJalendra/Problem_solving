@@ -2,10 +2,10 @@
 
 ## About the User
 - **Name:** Saurabh
-- **Goal (updated 2026-06-18):** interview-ready across the **FULL target board** — FAANG (Google/Meta/Amazon/TikTok), quant (Jane Street + others), Goldman, and AI/ML roles (Sarvam, IBM, A*STAR, Cohere, …). The prep is **general-purpose, NOT one-company.** DSA patterns, system design, and ML system design serve *every* company equally.
+- **Goal (updated 2026-12-24):** pass the coding rounds of ML/AI Research Engineer loops. General-purpose, NOT one company. Jane Street only for its ML Researcher track.
 - **Why the bar is calibrated to Jane Street:** JS is the *hardest* algorithmic/quant interview, so we set the difficulty ceiling there — clear that bar and you clear FAANG/quant/Goldman/AI-labs by default. JS is the **ruler, not the only target.** The JS-specific tier (Jane Street puzzles, Codeforces-novelty, heavy probability) is just the *top* of the ladder — additive, and it also serves quant funds + Goldman.
 - **Level:** intermediate Python; building competitive/algorithmic + quant-probability muscle from a low base.
-- **Timeline:** ~11 weeks → Aug 31, 2026. **State-driven, NOT calendar-pinned** (see below).
+- **Timeline (updated 2026-12-24):** daily from 1 January 2027 to 31 March 2027. One pattern a day to 14 January, then the selection rule below.
 - **Daily commitment:** Saurabh picks the time of day. No fixed slot.
 - **Three tracks run in parallel** (see "Tracks").
 
@@ -25,7 +25,7 @@
 Pick **3 DSA problems** from the pool by this rule:
 1. **Progression (1):** the next problem in the **current focus pattern** at your current difficulty. Advances breadth/depth.
 2. **Spaced review (1):** a previously **struggled** problem, or one solved ≥7 solve-days ago, resurfaced. Retention.
-3. **Weak-area / quant (1):** weighted to your **lowest per-topic success rate**, OR a **probability / Codeforces / Jane-Street-puzzle** problem (the top-bar/quant leg — also serves quant funds + Goldman; not JS-exclusive).
+3. **Weak area (1):** weighted to your **lowest per-topic success rate**. Never a quant puzzle (decided 2026-12).
 
 **Difficulty gate (per pattern, not global):**
 - 3 clean solves in a pattern at a level → advance that pattern's difficulty (easy→med→hard→JS-tier).
@@ -41,7 +41,7 @@ Do NOT take one topic all the way to `impossible` before starting the next — g
 - **Pass 1 (Weeks 1–4):** every pattern in the spine, `easy → intermediate`. Topic-by-topic: learn the concept (use its resource link) → solve a few easy→intermediate → move to the next pattern once it hits **intermediate competence** (the gate), not `impossible`.
 - **Pass 2 (Weeks 5–8):** revisit every pattern → `hard`. + start Codeforces Div 2 + probability puzzles.
 - **Pass 3 (Weeks 9–11):** → `impossible`/JS-tier (Codeforces Div 1, Jane Street puzzles, mocks).
-- **Within any pass the daily rule still holds:** 1 progression (current focus pattern) + 1 spaced-review (earlier topic) + 1 weak-area/quant. The review slot is what makes the spiral retain — topic-by-topic for *learning*, mixed for *not forgetting*.
+- **Within any pass the daily rule still holds:** 1 progression (current focus pattern) + 1 spaced-review (earlier topic) + 1 weak-area. The review slot is what makes the spiral retain — topic-by-topic for *learning*, mixed for *not forgetting*.
 
 ## Resource requirement (per problem — NON-NEGOTIABLE)
 Every problem entry MUST carry ≥1 **study resource** for the technique it tests (`references[]`: article + video where possible). When selecting a problem, **surface its resource first** so Saurabh learns the concept before attempting. If a new problem is added without a resource, add one before assigning it.
