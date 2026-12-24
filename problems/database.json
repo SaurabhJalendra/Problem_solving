@@ -9,11 +9,11 @@
       "probability",
       "combinatorics"
     ],
-    "total_problems": 74,
-    "last_updated": "2026-10-04",
+    "total_problems": 130,
+    "last_updated": "2026-12-24",
     "current_streak": 0,
     "longest_streak": 0,
-    "current_list": "Blind 75 first, NeetCode order (decided 2026-10-04); old m1_* pool kept, not assigned"
+    "current_list": "January 2027 list: 1-14 Jan, one pattern a day (slot = core, second, spare); old pool kept, not assigned"
   },
   "problems": [
     {
@@ -1980,7 +1980,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "easy",
       "list": "blind75",
-      "date_assigned": "2026-10-05",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -1992,7 +1992,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 6,
+      "slot": "spare"
     },
     {
       "id": "b75_valid-anagram",
@@ -2026,7 +2029,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "easy",
       "list": "blind75",
-      "date_assigned": "2026-10-05",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2038,7 +2041,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 1,
+      "slot": "core"
     },
     {
       "id": "b75_group-anagrams",
@@ -2049,7 +2055,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-06",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2061,7 +2067,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 2,
+      "slot": "core"
     },
     {
       "id": "b75_top-k-frequent-elements",
@@ -2072,7 +2081,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-06",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2084,7 +2093,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 3,
+      "slot": "core"
     },
     {
       "id": "b75_encode-and-decode-strings",
@@ -2118,7 +2130,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-07",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2130,7 +2142,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 4,
+      "slot": "second"
     },
     {
       "id": "b75_longest-consecutive-sequence",
@@ -2141,7 +2156,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-07",
+      "date_assigned": "2027-01-01",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2153,7 +2168,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 1,
+      "problem_number": 5,
+      "slot": "second"
     },
     {
       "id": "b75_valid-palindrome",
@@ -2164,7 +2182,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "easy",
       "list": "blind75",
-      "date_assigned": "2026-10-08",
+      "date_assigned": "2027-01-02",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2176,7 +2194,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 2,
+      "problem_number": 1,
+      "slot": "core"
     },
     {
       "id": "b75_3sum",
@@ -2187,7 +2208,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-08",
+      "date_assigned": "2027-01-02",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2199,7 +2220,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 2,
+      "problem_number": 2,
+      "slot": "core"
     },
     {
       "id": "b75_container-with-most-water",
@@ -2210,7 +2234,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-09",
+      "date_assigned": "2027-01-02",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2222,7 +2246,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 2,
+      "problem_number": 3,
+      "slot": "core"
     },
     {
       "id": "b75_best-time-to-buy-and-sell-stock",
@@ -2233,7 +2260,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "easy",
       "list": "blind75",
-      "date_assigned": "2026-10-09",
+      "date_assigned": "2027-01-03",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2245,7 +2272,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 3,
+      "problem_number": 1,
+      "slot": "core"
     },
     {
       "id": "b75_longest-substring-without-repeating-characters",
@@ -2256,7 +2286,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-10",
+      "date_assigned": "2027-01-03",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2268,7 +2298,10 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 3,
+      "problem_number": 2,
+      "slot": "core"
     },
     {
       "id": "b75_longest-repeating-character-replacement",
@@ -2279,7 +2312,7 @@
       "subtopic": "Blind 75 (NeetCode order)",
       "difficulty": "medium",
       "list": "blind75",
-      "date_assigned": "2026-10-10",
+      "date_assigned": "2027-01-03",
       "status": "pending",
       "solution_path": null,
       "notes": null,
@@ -2291,7 +2324,1466 @@
           "type": "article",
           "url": "https://neetcode.io/roadmap"
         }
-      ]
+      ],
+      "day": 3,
+      "problem_number": 3,
+      "slot": "core"
+    },
+    {
+      "id": "nc150_two-sum-ii-input-array-is-sorted",
+      "title": "Two Sum II Input Array Is Sorted",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "topic": "two-pointers",
+      "subtopic": "Two Pointers",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 2,
+      "problem_number": 4,
+      "date_assigned": "2027-01-02",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Two Sum II Input Array Is Sorted, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cQ1Oz4ckceM"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "nc150_permutation-in-string",
+      "title": "Permutation in String",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/permutation-in-string/",
+      "topic": "sliding-window",
+      "subtopic": "Sliding Window",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 3,
+      "problem_number": 4,
+      "date_assigned": "2027-01-03",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Permutation in String, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=UbyhOgBN834"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_minimum-window-substring",
+      "title": "Minimum Window Substring",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/minimum-window-substring/",
+      "topic": "sliding-window",
+      "subtopic": "Sliding Window",
+      "difficulty": "hard",
+      "month": 1,
+      "day": 3,
+      "problem_number": 5,
+      "date_assigned": "2027-01-03",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Minimum Window Substring, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=jSto0O4AJbM"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_sliding-window-maximum",
+      "title": "Sliding Window Maximum",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/sliding-window-maximum/",
+      "topic": "sliding-window",
+      "subtopic": "Sliding Window",
+      "difficulty": "hard",
+      "month": 1,
+      "day": 3,
+      "problem_number": 6,
+      "date_assigned": "2027-01-03",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Sliding Window Maximum, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=DfljaUwZsOk"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_valid-parentheses",
+      "title": "Valid Parentheses",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "topic": "stack",
+      "subtopic": "Stack",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 4,
+      "problem_number": 1,
+      "date_assigned": "2027-01-04",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Valid Parentheses, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=WTzjTskDFMg"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_min-stack",
+      "title": "Min Stack",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/min-stack/",
+      "topic": "stack",
+      "subtopic": "Stack",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 4,
+      "problem_number": 2,
+      "date_assigned": "2027-01-04",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Min Stack, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=qkLl7nAwDPo"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_daily-temperatures",
+      "title": "Daily Temperatures",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/daily-temperatures/",
+      "topic": "stack",
+      "subtopic": "Stack",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 4,
+      "problem_number": 3,
+      "date_assigned": "2027-01-04",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Daily Temperatures, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_evaluate-reverse-polish-notation",
+      "title": "Evaluate Reverse Polish Notation",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "topic": "stack",
+      "subtopic": "Stack",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 4,
+      "problem_number": 4,
+      "date_assigned": "2027-01-04",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Evaluate Reverse Polish Notation, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=iu0082c4HDE"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "nc150_binary-search",
+      "title": "Binary Search",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "topic": "binary-search",
+      "subtopic": "Binary Search",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 5,
+      "problem_number": 1,
+      "date_assigned": "2027-01-05",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Binary Search, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s4DPM8ct1pI"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_find-minimum-in-rotated-sorted-array",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "topic": "binary-search",
+      "subtopic": "Binary Search",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 5,
+      "problem_number": 2,
+      "date_assigned": "2027-01-05",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Find Minimum in Rotated Sorted Array, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=nIVW4P8b1VA"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_search-in-rotated-sorted-array",
+      "title": "Search in Rotated Sorted Array",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+      "topic": "binary-search",
+      "subtopic": "Binary Search",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 5,
+      "problem_number": 3,
+      "date_assigned": "2027-01-05",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Search in Rotated Sorted Array, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=U8XENwh8Oy8"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_koko-eating-bananas",
+      "title": "Koko Eating Bananas",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/koko-eating-bananas/",
+      "topic": "binary-search",
+      "subtopic": "Binary Search",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 5,
+      "problem_number": 4,
+      "date_assigned": "2027-01-05",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Koko Eating Bananas, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=U2SozAs9RzA"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_reverse-linked-list",
+      "title": "Reverse Linked List",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/reverse-linked-list/",
+      "topic": "linked-list",
+      "subtopic": "Linked List",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 6,
+      "problem_number": 1,
+      "date_assigned": "2027-01-06",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Reverse Linked List, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=G0_I-ZF0S38"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_linked-list-cycle",
+      "title": "Linked List Cycle",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "topic": "linked-list",
+      "subtopic": "Linked List",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 6,
+      "problem_number": 2,
+      "date_assigned": "2027-01-06",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Linked List Cycle, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=gBTe7lFR3vc"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_reorder-list",
+      "title": "Reorder List",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/reorder-list/",
+      "topic": "linked-list",
+      "subtopic": "Linked List",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 6,
+      "problem_number": 3,
+      "date_assigned": "2027-01-06",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Reorder List, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=S5bfdUTrKLM"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_remove-nth-node-from-end-of-list",
+      "title": "Remove Nth Node From End of List",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "topic": "linked-list",
+      "subtopic": "Linked List",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 6,
+      "problem_number": 4,
+      "date_assigned": "2027-01-06",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Remove Nth Node From End of List, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=XVuQxVej6y8"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_maximum-depth-of-binary-tree",
+      "title": "Maximum Depth of Binary Tree",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 7,
+      "problem_number": 1,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Maximum Depth of Binary Tree, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=hTM3phVI6YQ"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_binary-tree-level-order-traversal",
+      "title": "Binary Tree Level Order Traversal",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 7,
+      "problem_number": 2,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Binary Tree Level Order Traversal, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=6ZnyEApgFYg"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_validate-binary-search-tree",
+      "title": "Validate Binary Search Tree",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 7,
+      "problem_number": 3,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Validate Binary Search Tree, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s6ATEkipzow"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_lowest-common-ancestor-of-a-binary-search-tree",
+      "title": "Lowest Common Ancestor of a Binary Search Tree",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 7,
+      "problem_number": 4,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Lowest Common Ancestor of a Binary Search Tree, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=gs2LMfuOR9k"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "b75_kth-smallest-element-in-a-bst",
+      "title": "Kth Smallest Element in a BST",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 7,
+      "problem_number": 5,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Kth Smallest Element in a BST, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=5LUXSvjmGCw"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "b75_binary-tree-maximum-path-sum",
+      "title": "Binary Tree Maximum Path Sum",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "topic": "trees",
+      "subtopic": "Trees",
+      "difficulty": "hard",
+      "month": 1,
+      "day": 7,
+      "problem_number": 6,
+      "date_assigned": "2027-01-07",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Binary Tree Maximum Path Sum, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Hr5cWUld4vU"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "nc150_k-closest-points-to-origin",
+      "title": "K Closest Points to Origin",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "topic": "heap-tries",
+      "subtopic": "Heap / Priority Queue",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 8,
+      "problem_number": 1,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "K Closest Points to Origin, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=rI2EBUEMfTk"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_kth-largest-element-in-an-array",
+      "title": "Kth Largest Element in an Array",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "topic": "heap-tries",
+      "subtopic": "Heap / Priority Queue",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 8,
+      "problem_number": 2,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Kth Largest Element in an Array, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=XEmy13g1Qxc"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_implement-trie-prefix-tree",
+      "title": "Implement Trie Prefix Tree",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+      "topic": "heap-tries",
+      "subtopic": "Tries",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 8,
+      "problem_number": 3,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Implement Trie Prefix Tree, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=oobqoCJlHA0"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_find-median-from-data-stream",
+      "title": "Find Median From Data Stream",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "topic": "heap-tries",
+      "subtopic": "Heap / Priority Queue",
+      "difficulty": "hard",
+      "month": 1,
+      "day": 8,
+      "problem_number": 4,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Find Median From Data Stream, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=itmhHWaHupI"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "b75_design-add-and-search-words-data-structure",
+      "title": "Design Add and Search Words Data Structure",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "topic": "heap-tries",
+      "subtopic": "Tries",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 8,
+      "problem_number": 5,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Design Add and Search Words Data Structure, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=BTf05gs_8iU"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "nc150_task-scheduler",
+      "title": "Task Scheduler",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/task-scheduler/",
+      "topic": "heap-tries",
+      "subtopic": "Heap / Priority Queue",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 8,
+      "problem_number": 6,
+      "date_assigned": "2027-01-08",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Task Scheduler, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s8p8ukTyA2I"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "nc150_subsets",
+      "title": "Subsets",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/subsets/",
+      "topic": "backtracking",
+      "subtopic": "Backtracking",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 9,
+      "problem_number": 1,
+      "date_assigned": "2027-01-09",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Subsets, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=REOH22Xwdkk"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_combination-sum",
+      "title": "Combination Sum",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/combination-sum/",
+      "topic": "backtracking",
+      "subtopic": "Backtracking",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 9,
+      "problem_number": 2,
+      "date_assigned": "2027-01-09",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Combination Sum, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=GBKI9VSKdGg"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_word-search",
+      "title": "Word Search",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/word-search/",
+      "topic": "backtracking",
+      "subtopic": "Backtracking",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 9,
+      "problem_number": 3,
+      "date_assigned": "2027-01-09",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Word Search, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=pfiQ_PS1g8E"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_permutations",
+      "title": "Permutations",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/permutations/",
+      "topic": "backtracking",
+      "subtopic": "Backtracking",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 9,
+      "problem_number": 4,
+      "date_assigned": "2027-01-09",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Permutations, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s7AvT7cGdSo"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_number-of-islands",
+      "title": "Number of Islands",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/number-of-islands/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 1,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Number of Islands, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=pV2kpPD66nE"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_clone-graph",
+      "title": "Clone Graph",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/clone-graph/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 2,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Clone Graph, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=mQeF6bN8hMk"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_course-schedule",
+      "title": "Course Schedule",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/course-schedule/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 3,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Course Schedule, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=EgI5nU9etnU"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_rotting-oranges",
+      "title": "Rotting Oranges",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/rotting-oranges/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 4,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Rotting Oranges, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=y704fEOx0s0"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_pacific-atlantic-water-flow",
+      "title": "Pacific Atlantic Water Flow",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 5,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Pacific Atlantic Water Flow, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=s-VkcjHqkGI"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_course-schedule-ii",
+      "title": "Course Schedule II",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/course-schedule-ii/",
+      "topic": "graphs",
+      "subtopic": "Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 10,
+      "problem_number": 6,
+      "date_assigned": "2027-01-10",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Course Schedule II, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Akt3glAwyfY"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "nc150_network-delay-time",
+      "title": "Network Delay Time",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/network-delay-time/",
+      "topic": "advanced-graphs",
+      "subtopic": "Advanced Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 11,
+      "problem_number": 1,
+      "date_assigned": "2027-01-11",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Network Delay Time, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=EaphyqKU4PQ"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_min-cost-to-connect-all-points",
+      "title": "Min Cost to Connect All Points",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "topic": "advanced-graphs",
+      "subtopic": "Advanced Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 11,
+      "problem_number": 2,
+      "date_assigned": "2027-01-11",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Min Cost to Connect All Points, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=f7JOBJIC-NA"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_cheapest-flights-within-k-stops",
+      "title": "Cheapest Flights Within K Stops",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+      "topic": "advanced-graphs",
+      "subtopic": "Advanced Graphs",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 11,
+      "problem_number": 3,
+      "date_assigned": "2027-01-11",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Cheapest Flights Within K Stops, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=5eIK3zUdYmE"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_swim-in-rising-water",
+      "title": "Swim in Rising Water",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/swim-in-rising-water/",
+      "topic": "advanced-graphs",
+      "subtopic": "Advanced Graphs",
+      "difficulty": "hard",
+      "month": 1,
+      "day": 11,
+      "problem_number": 4,
+      "date_assigned": "2027-01-11",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Swim in Rising Water, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=amvrKlMLuGY"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_house-robber",
+      "title": "House Robber",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/house-robber/",
+      "topic": "1-d-dynamic-programming",
+      "subtopic": "1-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 12,
+      "problem_number": 1,
+      "date_assigned": "2027-01-12",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "House Robber, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=73r3KWiEvyk"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_coin-change",
+      "title": "Coin Change",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/coin-change/",
+      "topic": "1-d-dynamic-programming",
+      "subtopic": "1-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 12,
+      "problem_number": 2,
+      "date_assigned": "2027-01-12",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Coin Change, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=H9bfqozjoqs"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_longest-increasing-subsequence",
+      "title": "Longest Increasing Subsequence",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "topic": "1-d-dynamic-programming",
+      "subtopic": "1-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 12,
+      "problem_number": 3,
+      "date_assigned": "2027-01-12",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Longest Increasing Subsequence, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=cjWnW0hdF1Y"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_word-break",
+      "title": "Word Break",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/word-break/",
+      "topic": "1-d-dynamic-programming",
+      "subtopic": "1-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 12,
+      "problem_number": 4,
+      "date_assigned": "2027-01-12",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Word Break, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Sx9NNgInc3A"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_unique-paths",
+      "title": "Unique Paths",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/unique-paths/",
+      "topic": "2-d-dynamic-programming",
+      "subtopic": "2-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 13,
+      "problem_number": 1,
+      "date_assigned": "2027-01-13",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Unique Paths, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=IlEsdxuD4lY"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_longest-common-subsequence",
+      "title": "Longest Common Subsequence",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/longest-common-subsequence/",
+      "topic": "2-d-dynamic-programming",
+      "subtopic": "2-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 13,
+      "problem_number": 2,
+      "date_assigned": "2027-01-13",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Longest Common Subsequence, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Ua0GhsJSlWM"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_edit-distance",
+      "title": "Edit Distance",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/edit-distance/",
+      "topic": "2-d-dynamic-programming",
+      "subtopic": "2-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 13,
+      "problem_number": 3,
+      "date_assigned": "2027-01-13",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Edit Distance, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=XYi2-LPrwm4"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "nc150_target-sum",
+      "title": "Target Sum",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/target-sum/",
+      "topic": "2-d-dynamic-programming",
+      "subtopic": "2-D Dynamic Programming",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 13,
+      "problem_number": 4,
+      "date_assigned": "2027-01-13",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Target Sum, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=g0npyaQtAQM"
+        }
+      ],
+      "slot": "spare"
+    },
+    {
+      "id": "b75_maximum-subarray",
+      "title": "Maximum Subarray",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/maximum-subarray/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Greedy",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 14,
+      "problem_number": 1,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Maximum Subarray, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=5WZl3MMT0Eg"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_merge-intervals",
+      "title": "Merge Intervals",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/merge-intervals/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Intervals",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 14,
+      "problem_number": 2,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Merge Intervals, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=44H3cEC2fFM"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_number-of-1-bits",
+      "title": "Number of 1 Bits",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/number-of-1-bits/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Bit Manipulation",
+      "difficulty": "easy",
+      "month": 1,
+      "day": 14,
+      "problem_number": 3,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Number of 1 Bits, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=5Km3utixwZs"
+        }
+      ],
+      "slot": "core"
+    },
+    {
+      "id": "b75_jump-game",
+      "title": "Jump Game",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/jump-game/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Greedy",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 14,
+      "problem_number": 4,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Jump Game, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Yan0cv2cLy8"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "b75_rotate-image",
+      "title": "Rotate Image",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/rotate-image/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Math & Geometry",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 14,
+      "problem_number": 5,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Rotate Image, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=fMSJSS7eO1w"
+        }
+      ],
+      "slot": "second"
+    },
+    {
+      "id": "b75_insert-interval",
+      "title": "Insert Interval",
+      "source": "LeetCode",
+      "url": "https://leetcode.com/problems/insert-interval/",
+      "topic": "greedy-intervals-bits-maths",
+      "subtopic": "Intervals",
+      "difficulty": "medium",
+      "month": 1,
+      "day": 14,
+      "problem_number": 6,
+      "date_assigned": "2027-01-14",
+      "status": "pending",
+      "solution_path": null,
+      "notes": null,
+      "time_spent_minutes": null,
+      "struggled": null,
+      "references": [
+        {
+          "title": "Insert Interval, NeetCode video (after the attempt)",
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=A8NUOmlwOlM"
+        }
+      ],
+      "slot": "spare"
     }
   ]
 }
