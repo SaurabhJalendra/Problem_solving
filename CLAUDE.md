@@ -10,6 +10,7 @@
 - **Three tracks run in parallel** (see "Tracks").
 
 ## State-driven, not calendar-driven (CORE CHANGE from v1)
+- **Exception, 1 to 14 January 2027:** problems are fixed per day, one pattern a day (`date_assigned` + `slot` = core, second, spare). From 15 January the rule below applies again.
 - v1 pre-assigned problems to fixed dates (`date_assigned: 2026-04-29`) → went stale before starting. **Removed.**
 - Problems are now a **POOL** tagged by `track × pattern × difficulty × goal_relevance`. The tutor **selects today's set by a rule each session** (below).
 - "Day 1" = the first day you solve, whatever the date. **Streak = solve-days, not calendar-days.** Miss a day → nothing breaks; the rule just runs next time.
